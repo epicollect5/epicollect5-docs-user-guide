@@ -85,3 +85,22 @@ The fix is done by the **project CREATOR or MANAGER(s)**, on the server, and tak
 **If re-saving the project is not possible**
 
 Deleting the project on the device and adding it again also replaces the local copy — but this **removes all entries stored on that device, including entries that were never uploaded**. Use it only as a last resort, and always export or upload first.
+
+### Export folder left by a previous installation
+
+Sometimes Android keeps an exported project folder after Epicollect5 has been removed and installed again. When this happens, Epicollect5 may not be able to replace files inside that project’s folder.
+
+This is an Android storage restriction. It does not mean Epicollect5 is missing a permission, and reinstalling the app again will not usually fix it.
+
+#### What to do
+
+1. Open the **Files** app on your device.
+2. Open **Documents**, then **Epicollect5**.
+3. Delete the folder for the project you were trying to export.
+4. Return to Epicollect5 and try **Send to device** again.
+
+If that does not work, back up any exports you want to keep, then delete the entire **Epicollect5** folder from **Documents** and try the export again. Deleting this folder removes exports for all projects stored there.
+
+If the folder is synchronised with another service, make sure you have a copy of any files you want to keep before deleting them. You may need to pause synchronisation temporarily so the old folder is not restored automatically.
+
+Your project data in Epicollect5 is not deleted. This only removes exported copies from your device.
