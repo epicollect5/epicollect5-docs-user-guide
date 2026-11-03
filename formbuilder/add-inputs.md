@@ -22,11 +22,11 @@ Once a question gets selected (clicking on it, it also gets a purple colour), it
 
 ![](../.gitbook/assets/add-inputs-properties-panel.png)
 
-Here is where the basic properties for a question get set.&#x20;
+Here is where the basic properties for a question get set.
 
 ### Question Text
 
-The **question** text is always set here.&#x20;
+The **question** text is always set here.
 
 Just type your question and you are good to go. You **MUST** have some text set for each question, or the question will be invalid.
 
@@ -38,18 +38,18 @@ On this panel you also have the option to set a question as:
 
 ### Required
 
-The answer is required by the user to proceed with the form. &#x20;
+The answer is required by the user to proceed with the form.
 
 ### Title
 
 the answer will be used to identify a single entry when viewing the entries on a device or on the server **(**[**Read title section for more info**](title.md)**)**
 
 {% hint style="info" %}
-If the question is of type README_,_ you can only specify some text to be shown, and basic formatting is available
+If the question is of type README\_,\_ you can only specify some text to be shown, and basic formatting is available
 {% endhint %}
 
 {% hint style="info" %}
-If the question is of type RADIO_,_ DROPDOWN_,_ or CHECKBOX, you can list all the possible answers here as well. Just click on "Add Answer" and modify the placeholder text with anything you want. You **MUST** have at least one possible answer set.
+If the question is of type RADIO\_,\_ DROPDOWN\_,\_ or CHECKBOX, you can list all the possible answers here as well. Just click on "Add Answer" and modify the placeholder text with anything you want. You **MUST** have at least one possible answer set.
 {% endhint %}
 
 {% hint style="info" %}
@@ -69,7 +69,33 @@ The input field on the device will be pre-filled with the value set here, think 
 ### Regex
 
 The answer MUST match a regular expression. A regular expression (regex) is a special text string for describing a search pattern. You can think of regular expressions as wildcards.\
-You are probably familiar with wildcard notations such as `*.txt` to find all text files in a file manager. The regex equivalent is `.*\.txt` **(**[**What is a regex?**](https://en.wikipedia.org/wiki/Regular\_expression)**)**
+You are probably familiar with wildcard notations such as `*.txt` to find all text files in a file manager. The regex equivalent is `.*\.txt` **(**[**What is a regex?**](https://en.wikipedia.org/wiki/Regular_expression)**)**
+
+If a pattern does not compile, the app refuses the project and shows:
+
+{% hint style="danger" %}
+**Error** — _The regular expression is invalid or malformed._
+
+`"Question title" (pattern)`
+{% endhint %}
+
+Common causes:
+
+* Unclosed group: `(`, `((a)`
+* Unclosed character class: `[a-`, `[0-9`
+* Invalid quantifier range: `a{2,1}` (min greater than max)
+* Stray or unescaped metacharacter: `\`, `*`, `+`, `?` in the wrong position
+* Mismatched parentheses or brackets
+
+**How to fix:** correct the pattern in the formbuilder, re-publish the project, then re-add / update it in the app. On an **update**, the app refuses the new structure before replacing the installed one, so the previous structure, entries and media are preserved.
+
+#### Engine could not be checked (unverifiable) <a href="#engine-could-not-be-checked-unverifiable" id="engine-could-not-be-checked-unverifiable"></a>
+
+On the rare occasion the PCRE2 engine cannot be loaded on a supported device, the app refuses the project as **unverifiable** instead:
+
+> _This project cannot be added/updated/opened because its regular expressions could not be checked on this device. Please retry, or try another device._
+
+This is a device-side failure, not a broken pattern. Retry, or try another device. A genuinely malformed pattern always takes precedence over an unverifiable one in the same project.
 
 ### Double Entry
 
@@ -87,8 +113,7 @@ For DATE and TIME questions, **a selection of date or time format is available**
 
 ### Numeric (Integer or Decimal)
 
-NUMERIC questions: a **min** and **max** value can be set. Also, there is the option for the question to be **decimal** (float) or **integer.**\
-
+NUMERIC questions: a **min** and **max** value can be set. Also, there is the option for the question to be **decimal** (float) or **integer.**\\
 
 ![](../.gitbook/assets/add-inputs-advanced-numeric-panel.png)
 
