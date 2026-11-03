@@ -2,9 +2,9 @@
 
 Questions can be dragged from the left column into the middle one. A preview overlay will show you where the question will be placed.
 
-Questions in the middle column can be re-ordered dragging them above or below other questions.
+Questions in the middle column can be reordered by dragging them above or below other questions.
 
-Notice some indicator icon on the right of each question:
+Notice the indicator icon on the right of each question:
 
 * A green check: the question is **valid**
 * A yellow warning sign: the question is **invalid**
@@ -12,7 +12,7 @@ Notice some indicator icon on the right of each question:
 
 ![](../.gitbook/assets/add-inputs-1.png)
 
-Once a question gets selected (clicking on it, it also gets a purple colour), its settings panel appear on the right, divided in:
+Once a question gets selected (clicking on it also gives it a purple colour), its settings panel appear on the right, divided into:
 
 * Properties
 * Advanced
@@ -28,21 +28,21 @@ Here is where the basic properties for a question get set.
 
 The **question** text is always set here.
 
-Just type your question and you are good to go. You **MUST** have some text set for each question, or the question will be invalid.
+Just type your question, and you are good to go. You **MUST** have some text set for each question, or the question will be invalid.
 
 {% hint style="warning" %}
 A project can be saved only when **ALL** its questions are valid.
 {% endhint %}
 
-On this panel you also have the option to set a question as:
+On this panel, you also have the option to set a question as:
 
 ### Required
 
-The answer is required by the user to proceed with the form.
+The answer is required to proceed with the form.
 
 ### Title
 
-the answer will be used to identify a single entry when viewing the entries on a device or on the server **(**[**Read title section for more info**](title.md)**)**
+The answer will be used to identify a single entry when viewing the entries on a device or on the server **(**[**Read title section for more info**](title.md)**)**
 
 {% hint style="info" %}
 If the question is of type README\_,\_ you can only specify some text to be shown, and basic formatting is available
@@ -53,23 +53,25 @@ If the question is of type RADIO\_,\_ DROPDOWN\_,\_ or CHECKBOX, you can list al
 {% endhint %}
 
 {% hint style="info" %}
-For LOCATION, PHOTO, AUDIO, VIDEO, BRANCH, and GROUP you can only specify the question text.
+For LOCATION, PHOTO, AUDIO, VIDEO, BRANCH, and GROUP, you can only specify the question text.
 {% endhint %}
 
 ## Advanced
 
 ![](../.gitbook/assets/add-inputs-advanced-panel.png)
 
-Advanced settings depend on the question types. If the question does not have any advanced setting the tab will be disabled.
+Advanced settings depend on the question types. If the question has no advanced settings, the tab will be disabled.
 
 ### Initial Answer (default answer)
 
-The input field on the device will be pre-filled with the value set here, think of it as a default answer.
+The input field on the device will be pre-filled with the value set here; think of it as a default answer.
 
 ### Regex
 
 The answer MUST match a regular expression. A regular expression (regex) is a special text string for describing a search pattern. You can think of regular expressions as wildcards.\
-You are probably familiar with wildcard notations such as `*.txt` to find all text files in a file manager. The regex equivalent is `.*\.txt` **(**[**What is a regex?**](https://en.wikipedia.org/wiki/Regular_expression)**)**
+You are probably familiar with wildcard notations such as `*.txt` to find all text files in a file manager. The regex equivalent is `.*\.txt` **(**[**What is a regex?**](https://en.wikipedia.org/wiki/Regular_expression)**)**\
+\
+When a project is added or updated, the app compiles every question regex on the device with a **PCRE2 engine (WebAssembly)**. A pattern must compile cleanly before the project can be used. This guarantees that PCRE-only syntax — possessive quantifiers (`^[0-9]{3}+$`), atomic groups (`(?>...)`), inline modifiers (`(?i)`), named groups (`(?P<name>)`), conditionals, branch resets, recursion/subroutines (`(?R)`, `(?1)`, `(?&name)`), `(?(DEFINE))`, backtracking verbs, callouts — is accepted, instead of being rejected the way JavaScript's `RegExp` would reject it.
 
 If a pattern does not compile, the app refuses the project and shows:
 
