@@ -15,6 +15,8 @@ We invite you to explore this collection to discover the breadth of applications
 
 Whether you're a seasoned researcher, a curious student, or a passionate advocate for data-driven decision-making, you'll find inspiration and knowledge within these pages.
 
+{% embed url="https://report.az/sehiyye-xeberler/baki-ve-abseronda-tekdirnaqli-heyvanlar-arasinda-epizootoloji-monitorinq-kecirilecek" %}
+
 {% embed url="https://mymodernmet.com/charapa-turtle-women-ecuadorian-amazon/" %}
 
 {% embed url="https://ua.news/en/world/zhinki-narodu-siiekopayi-dopomagaiut-vidnovlenniu-populiatsiyi-cherepakh-v-amazoniyi-mongabay" %}
