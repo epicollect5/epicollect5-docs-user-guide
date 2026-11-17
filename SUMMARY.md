@@ -6,7 +6,7 @@
 
 * [Projects and Entries Syncing](about/projects-and-entries-syncing.md)
 * [Our Community](about/our-community.md)
-* [Privacy Policy](about/privacy-policy.md)
+* [Privacy Policy & Terms Of Services](about/privacy-policy.md)
 * [Cookie Policy](about/cookie-policy.md)
 * [News & Papers](about/news-and-papers.md)
 * [Epicollect5 Citation](about/epicollect5-citation.md)
