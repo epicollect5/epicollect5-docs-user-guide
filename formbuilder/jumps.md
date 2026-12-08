@@ -105,4 +105,12 @@ For practical implementation details, see the examples -> [**Other, please speci
 
 ### Jumps and Branches
 
-Coming soon...
+#### Why are existing branch entries being removed?
+
+A **branch entry** is a set of child records attached to a branch question in the main entry. A **jump** changes which questions are reached based on earlier answers.
+
+If your answers cause a jump to skip a branch question, that question is no longer part of the current path through the form. When you save this edited main entry, existing branch entries attached to that skipped question are removed so the saved data matches the current form flow.
+
+This can happen if you change an earlier answer and the jump now bypasses a branch question that was previously answered, or if you go back and change answers while completing the form.
+
+Review your answers before saving. If you need the existing branch entries, keep the branch question on the current path before saving.
