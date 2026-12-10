@@ -15,6 +15,8 @@ We invite you to explore this collection to discover the breadth of applications
 
 Whether you're a seasoned researcher, a curious student, or a passionate advocate for data-driven decision-making, you'll find inspiration and knowledge within these pages.
 
+{% embed url="https://musavat.com/ru/mobile/news/v-azerbajdzhane-proverili-pchelovodcheskie-hozyajstva-na-zabolevaniya_1302072.html" %}
+
 {% embed url="https://bioengineer.org/menstrual-cup-adoption-lags-behind-high-awareness-among-indian-healthcare-students/" %}
 
 {% embed url="https://casrai.org/guides/epicollect" %}
