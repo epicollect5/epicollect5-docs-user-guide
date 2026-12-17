@@ -15,6 +15,8 @@ We invite you to explore this collection to discover the breadth of applications
 
 Whether you're a seasoned researcher, a curious student, or a passionate advocate for data-driven decision-making, you'll find inspiration and knowledge within these pages.
 
+{% embed url="https://agonas.gr/2026/12/17/%CF%84%CF%81%CE%B5%CE%B9%CF%82-%CE%B9%CE%B4%CE%AD%CE%B5%CF%82-%CE%B3%CE%B9%CE%B1-%CE%BC%CE%B9%CE%B1-%CF%80%CE%B9%CE%BF-%CF%80%CF%81%CE%AC%CF%83%CE%B9%CE%BD%CE%B7-%CE%BE%CE%AC%CE%BD%CE%B8%CE%B7-%CE%B3/" %}
+
 {% embed url="https://musavat.com/ru/mobile/news/v-azerbajdzhane-proverili-pchelovodcheskie-hozyajstva-na-zabolevaniya_1302072.html" %}
 
 {% embed url="https://bioengineer.org/menstrual-cup-adoption-lags-behind-high-awareness-among-indian-healthcare-students/" %}
