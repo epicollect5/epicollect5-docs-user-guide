@@ -25,33 +25,45 @@ Community discussion, feel free to contribute ->\
 
 
 
-### Dark Mode
+## Lockdown Mode on iPhone
 
-Currently, Epicollect5 does not support a native dark mode, but we understand that it is a highly desired feature. We are actively considering enhancements like this for future updates to improve the user experience.
+You may see this message when adding a project:
 
-If you are using an Android device, there is an option to enable "Force Dark Mode" within the Developer Settings, which could help achieve a darker interface across apps. To try this, you can access the setting by navigating to Developer Settings on your device. Here’s a helpful guide on how to enable it ->
+> This project cannot be added because its regular expressions could not be checked on this device. Please retry, or try another device.
 
-{% embed url="https://www.nextpit.com/force-apps-use-dark-mode-android" %}
+The same message may say _updated_ or _opened_ instead of _added_.
 
-Additionally, it’s worth noting that Android 15 is expected to make this dark mode option more widely available to all users without requiring developer settings. You can read more about this upcoming feature ->
+### What is happening
 
-{% embed url="https://www.androidauthority.com/android-15-make-all-apps-dark-3437447/" %}
+Your iPhone has a high-security setting called **Lockdown Mode**. While it is on, your iPhone switches off a part of the browser that Epicollect5 needs to check the rules (regular expressions) used by some projects.
 
-<div>
+This is a protection setting on your phone. There is nothing wrong with the project, and nothing wrong with Epicollect5.
 
-<figure><img src="../.gitbook/assets/Screenshot_20241030_151029_Epicollect5.jpg" alt=""><figcaption></figcaption></figure>
+### What it means
 
- 
+* The project cannot be added or updated on this phone while Lockdown Mode is on.
+* If the project is already on your phone, some answer checks are skipped when you save entries.
 
-<figure><img src="../.gitbook/assets/Screenshot_20241030_151011_Epicollect5.jpg" alt=""><figcaption></figcaption></figure>
+### How to fix it
 
- 
+**Option 1 - allow Epicollect5 in Lockdown Mode**
 
-<figure><img src="../.gitbook/assets/Screenshot_20241030_150959_Epicollect5.jpg" alt=""><figcaption></figcaption></figure>
+1. Open the **Settings** app.
+2. Go to **Privacy & Security** → **Lockdown Mode**.
+3. Tap **Allowed Apps** and turn on **Epicollect5**.
+4. Reopen Epicollect5 and try again.
 
-</div>
+**Option 2 - use another device**
 
-If you are using an iPhone, you might try this approach ->
+Add the project from a phone or computer that does not have Lockdown Mode on.
 
-{% embed url="https://www.howtogeek.com/692271/how-to-force-dark-mode-in-any-iphone-app-with-smart-invert/" %}
+You can also turn Lockdown Mode off entirely if you don't need it. It is an extra protection meant for people who may be targeted by sophisticated attacks.
+
+### Your data is safe
+
+Your entries and downloads are not affected.
+
+### Learn more
+
+* Apple: [About Lockdown Mode](https://support.apple.com/en-us/105120)
 
