@@ -29,7 +29,7 @@ Community discussion, feel free to contribute ->\
 
 You may see this message when adding a project:
 
-> This project cannot be added because its regular expressions could not be checked on this device. Please retry, or try another device.
+> Regex engine not available on this device. Whitelist Epicollect5 in Lockdown Mode and try again.
 
 The same message may say _updated_ or _opened_ instead of _added_.
 
@@ -58,6 +58,10 @@ This is a protection setting on your phone. There is nothing wrong with the proj
 Add the project from a phone or computer that does not have Lockdown Mode on.
 
 You can also turn Lockdown Mode off entirely if you don't need it. It is an extra protection meant for people who may be targeted by sophisticated attacks.
+
+**Option 3 - do not use regex**
+
+Remove regex patterns from the project&#x20;
 
 ### Your data is safe
 
