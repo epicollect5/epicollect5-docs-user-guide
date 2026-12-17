@@ -50,7 +50,7 @@ This is a protection setting on your phone. There is nothing wrong with the proj
 
 1. Open the **Settings** app.
 2. Go to **Privacy & Security** → **Lockdown Mode**.
-3. Tap **Allowed Apps** and turn on **Epicollect5**.
+3. Tap **Customise Websites** → **Apps** and turn off **Epicollect5**.
 4. Reopen Epicollect5 and try again.
 
 **Option 2 - use another device**
