@@ -139,7 +139,3 @@
 * [FAQ](extra/faq.md)
 * [How-to Videos](extra/how-to-videos.md)
 * [Known Issues](extra/known-issues.md)
-
-***
-
-* [DRAW USER GUIDE](draw-user-guide.md)
